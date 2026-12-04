@@ -1,0 +1,11 @@
+# Originais e arquivos que o site não usa (ficam só no seu computador)
+_arquivo/
+
+# Configuração local de ferramentas
+.claude/
+.vscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
